@@ -4,11 +4,11 @@
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
 	"require": {
-		"automattic/jetpack-assets": "^5.0.23",
+		"automattic/jetpack-assets": "^5.0.24",
 		"automattic/jetpack-autoloader": "^6.0.4",
 		"automattic/jetpack-composer-plugin": "^5.0.1",
 		"automattic/jetpack-config": "^4.0.1",
-		"automattic/jetpack-connection": "^9.20.1-alpha",
+		"automattic/jetpack-connection": "^9.20.1",
 		"automattic/jetpack-plugin-deactivation": "^0.4.6-alpha",
 		"automattic/jetpack-sync": "^5.7.3",
 		"automattic/jetpack-status": "^7.1.2"

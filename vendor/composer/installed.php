@@ -38,9 +38,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-assets' => array(
-            'pretty_version' => '5.0.23',
-            'version' => '5.0.23.0',
-            'reference' => '6cb50aca95cb894e7269c12ce68fef899e5ad6ec',
+            'pretty_version' => '5.0.24',
+            'version' => '5.0.24.0',
+            'reference' => '236a3437f25596576d07c8742b0789e984bd2f4d',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-assets',
             'aliases' => array(),
@@ -74,9 +74,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-connection' => array(
-            'pretty_version' => '9.20.1-alpha.1796634902',
-            'version' => '9.20.1.0-alpha1796634902',
-            'reference' => 'fd39903f1c47f7902be515168b70d50e31d741e4',
+            'pretty_version' => '9.20.1',
+            'version' => '9.20.1.0',
+            'reference' => '31a0ee2be7412e7dc9e20b6d192ec254e61580d9',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -121,7 +121,7 @@
         'automattic/jetpack-plugin-deactivation' => array(
             'pretty_version' => '0.4.6-alpha.1796246503',
             'version' => '0.4.6.0-alpha1796246503',
-            'reference' => 'ab84985e0e2df96ec3b17e28f5b5a8b8961d8e15',
+            'reference' => '2238e02b3538de9d0efb81f98c92cf5fb8846013',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-plugin-deactivation',
             'aliases' => array(),
@@ -157,7 +157,7 @@
         'automattic/jetpack-sync' => array(
             'pretty_version' => '5.7.3',
             'version' => '5.7.3.0',
-            'reference' => 'db301689a8c1364c688ec3fb00baa329c4befc1f',
+            'reference' => 'cc86318f3f28b9bfb3e1efc99e516684aff44ce5',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-sync',
             'aliases' => array(),
