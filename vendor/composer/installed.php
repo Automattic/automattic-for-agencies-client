@@ -74,9 +74,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-connection' => array(
-            'pretty_version' => '9.21.1',
-            'version' => '9.21.1.0',
-            'reference' => '3cfb7bc47dbfeff5327915ccf5962149a4eb6ba7',
+            'pretty_version' => '9.21.2',
+            'version' => '9.21.2.0',
+            'reference' => '6603e789e776d932558e111ede7c3f9f5e9abf0f',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -157,7 +157,7 @@
         'automattic/jetpack-sync' => array(
             'pretty_version' => '5.8.0',
             'version' => '5.8.0.0',
-            'reference' => 'a88bcec50750158fe9de3dbadba5e5d934da35a3',
+            'reference' => '6cf02445713062bd6a5a931214996f8051b8ad6c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-sync',
             'aliases' => array(),
