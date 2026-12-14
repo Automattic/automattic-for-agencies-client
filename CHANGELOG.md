@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Update dependencies.
+- Update package dependencies.
 
 ## 0.11.0 - 2026-12-10
 ### Added
