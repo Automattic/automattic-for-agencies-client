@@ -14,6 +14,9 @@ This is an alpha version! The changes listed here are not final.
 - Update dependencies.
 - Update package dependencies.
 
+### Fixed
+- Connection: Improve the security of requests to WordPress.com.
+
 ## 0.11.0 - 2026-12-10
 ### Added
 - Connection: Show connection errors on the Connectors card, and keep showing the connection owner when their account connection breaks. [#53596]
