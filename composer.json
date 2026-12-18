@@ -8,9 +8,9 @@
 		"automattic/jetpack-autoloader": "^6.0.4",
 		"automattic/jetpack-composer-plugin": "^5.0.1",
 		"automattic/jetpack-config": "^4.0.1",
-		"automattic/jetpack-connection": "^9.23.2",
+		"automattic/jetpack-connection": "^9.24.0-alpha",
 		"automattic/jetpack-plugin-deactivation": "^0.4.7",
-		"automattic/jetpack-sync": "^5.9.2",
+		"automattic/jetpack-sync": "^5.9.3-alpha",
 		"automattic/jetpack-status": "^7.1.4"
 	},
 	"require-dev": {
@@ -58,6 +58,6 @@
 			"automattic/jetpack-autoloader": true,
 			"automattic/jetpack-composer-plugin": true
 		},
-		"autoloader-suffix": "c4802e05bbcf59fd3b6350e8d3e5482c_automattic_for_agencies_clientⓥ0_12_1_alpha"
+		"autoloader-suffix": "c4802e05bbcf59fd3b6350e8d3e5482c_automattic_for_agencies_clientⓥ0_13_0_alpha"
 	}
 }
