@@ -17,6 +17,9 @@ This is an alpha version! The changes listed here are not final.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 - Update dependencies.
 
+### Fixed
+- Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
+
 ## 0.12.0 - 2026-12-17
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner. [#55900]
