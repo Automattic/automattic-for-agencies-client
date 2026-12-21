@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 - Update dependencies.
+- Update package dependencies.
 
 ### Fixed
 - Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
